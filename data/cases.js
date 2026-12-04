@@ -1,7 +1,7 @@
 // 자동 생성 파일입니다. 직접 고치지 말고 npm run update 를 실행하세요.
 window.CASES_DB = {
  "version": 1,
- "updatedAt": "2026-12-03T02:33:02.204Z",
+ "updatedAt": "2026-12-04T04:30:02.999Z",
  "cases": [
   {
    "id": "2087b7f80d71",
